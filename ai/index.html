@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Giancarlo Michael | AI Solutions</title>
+<meta name="description" content="Giancarlo Michael: enterprise AI deployment, product delivery, and customer facing technical work.">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Space+Grotesk:wght@600;700&family=Inter:wght@400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<header class="nav" id="top">
+  <a class="nav__brand" href="#top">Giancarlo Michael</a>
+  <button class="nav__toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+  <nav class="nav__links" id="navLinks" aria-label="Primary">
+    <a href="#about">About</a>
+    <a href="#portfolio">Projects</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+
+  <section class="hero">
+    <div class="section-inner">
+      <p class="eyebrow">AI Solutions &amp; Enterprise Deployment</p>
+      <h1><span class="hero-name-line">Hi, I'm</span><span class="hero-name-line headline-muted">Giancarlo.</span></h1>
+      <div class="hero-text-photo-row">
+        <img class="hero-photo" src="../assets/headshot.png" alt="Portrait of Giancarlo Michael">
+        <div class="hero-text-col">
+          <p class="hero-title">Product Lead &amp; Global Account Lead</p>
+          <p class="hero-meta">Six Play Consulting &middot; San Diego, CA</p>
+          <p class="hero-sub">
+            I turn messy enterprise workflows into software people actually use.
+            <strong>For four years I've worked with CIOs and executives on complex technology decisions, built a SaaS platform from zero to production, and built AI tools and agents that do real work.</strong>
+            I'm looking to do that full time: finding where AI fits inside a customer's operations, building it, and driving adoption until it sticks.
+          </p>
+        </div>
+      </div>
+      <div class="hero__cta">
+        <a class="btn btn--primary" href="https://elevenlabs.io/app/talk-to?agent_id=agent_0001m7qytv2ceqhamq4vj1bjd69b" target="_blank" rel="noopener">Talk to my voice agent</a>
+        <a class="btn btn--ghost" href="../assets/resume-ai.pdf" target="_blank" rel="noopener">Download resume</a>
+      </div>
+      <div class="hero__socials">
+        <a href="https://linkedin.com/in/giancarlo-michael" target="_blank" rel="noopener" aria-label="LinkedIn">LinkedIn</a>
+        <a href="https://github.com/GianiMichael" target="_blank" rel="noopener" aria-label="GitHub">GitHub</a>
+        <a href="mailto:Giancarlo.Michael@outlook.com" aria-label="Email">Email</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="about">
+    <div class="section-inner">
+      <p class="section__eyebrow">About</p>
+      <h2 class="section__title"><span class="headline-muted">Commercial person</span> who builds</h2>
+      <div class="about__grid">
+        <div class="about__copy">
+          <p>
+            At Six Play Consulting I manage 20+ enterprise accounts representing about $1.5M in recurring revenue and hit 115% of quota this past year, running discovery with CIOs, VPs of Technology, and CEOs and structuring deals across connectivity, cloud, cybersecurity, and AI.
+          </p>
+          <p>
+            In parallel I lead ASTRA, our multi tenant SaaS platform, from architecture and requirements through client onboarding, change management, and Version 2.0 with an AI assistant. I also build internal AI tools with Claude that turned 20 to 30 minute tasks into one minute ones.
+          </p>
+          <p>
+            The throughline: understand how a customer actually works, map it to a system, and stay with it until people adopt it.
+          </p>
+        </div>
+        <div class="about__facts">
+          <div class="fact">
+            <span class="fact__label">Location</span>
+            <span class="fact__value">San Diego, CA &middot; Open to remote</span>
+          </div>
+          <div class="fact">
+            <span class="fact__label">Currently</span>
+            <span class="fact__value">Product Lead &amp; Global Account Lead, Six Play Consulting</span>
+          </div>
+          <div class="fact">
+            <span class="fact__label">Looking for</span>
+            <span class="fact__value">Deployment, solutions, and customer facing technical roles in AI</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="portfolio">
+    <div class="section-inner">
+    <p class="section__eyebrow">Portfolio</p>
+    <h2 class="section__title">Projects</h2>
+
+    <div class="cards">
+      <article class="card" id="voice-agent">
+        <span class="card__hairline" aria-hidden="true"></span>
+        <div class="card__row">
+          <div class="card__media">
+            <div class="browser-frame">
+              <div class="browser-frame__bar">
+                <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+              </div>
+              <div class="browser-frame__viewport">
+                <img src="../assets/voice-agent-preview.png" alt="Telecom AI voice agent built on ElevenLabs">
+              </div>
+            </div>
+          </div>
+          <div class="card__body">
+            <h3>Telecom AI Voice Agent</h3>
+            <dl class="card__pillars">
+              <div class="card__pillar">
+                <dt>Problem</dt>
+                <dd>Store managers at multi location retailers see telecom bills jump and have no fast way to learn why, so questions pile up with a small telecom team.</dd>
+              </div>
+              <div class="card__pillar">
+                <dt>Approach</dt>
+                <dd>Built a voice agent on ElevenLabs ElevenAgents with a guarded system prompt, a billing policy knowledge base, and two webhook tools calling a Python FastAPI service: one verifies the caller and pulls store billing, one logs escalation tickets. Verification is enforced server side.</dd>
+              </div>
+              <div class="card__pillar">
+                <dt>Result</dt>
+                <dd>A live agent anyone can call that explains bill changes, flags unused lines, and opens a ticket with an ID the caller hears back.</dd>
+              </div>
+            </dl>
+            <ul class="card__tags">
+              <li>ElevenAgents</li><li>Python</li><li>FastAPI</li><li>Webhooks</li>
+            </ul>
+            <div class="card__links">
+              <a href="https://elevenlabs.io/app/talk-to?agent_id=agent_0001m7qytv2ceqhamq4vj1bjd69b" target="_blank" rel="noopener">Talk to it live &rarr;</a>
+              <a href="https://github.com/GianiMichael/coastline-billing-api" target="_blank" rel="noopener">GitHub &rarr;</a>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="card" id="astra">
+        <span class="card__hairline" aria-hidden="true"></span>
+        <div class="card__row">
+          <div class="card__media">
+            <div class="browser-frame">
+              <div class="browser-frame__bar">
+                <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+              </div>
+              <div class="browser-frame__viewport">
+                <img src="../assets/astra-v2-preview.png" alt="ASTRA platform dashboard with illustrative data">
+              </div>
+            </div>
+          </div>
+          <div class="card__body">
+            <h3>ASTRA: Enterprise Telecom Operations Platform</h3>
+            <dl class="card__pillars">
+              <div class="card__pillar">
+                <dt>Problem</dt>
+                <dd>Enterprise clients ran circuits across 5 to 10+ carriers with contracts, quotes, and tickets scattered across spreadsheets, email, and carrier portals.</dd>
+              </div>
+              <div class="card__pillar">
+                <dt>Approach</dt>
+                <dd>Took a multi tenant SaaS platform from concept to production as Product Lead: designed the architecture and workflows, wrote requirements, ran delivery with an external engineering team, migrated each client's circuit inventory, and ran adoption sessions. Version 2.0 added an AI assistant.</dd>
+              </div>
+              <div class="card__pillar">
+                <dt>Result</dt>
+                <dd>About 100 users across 10 organizations with 100% client retention, and circuit lookups cut from about 20 minutes to one.</dd>
+              </div>
+            </dl>
+            <ul class="card__tags">
+              <li>Product Lead</li><li>B2B SaaS</li><li>Change Management</li><li>AI Assistant</li>
+            </ul>
+            <div class="card__links">
+              <a href="https://github.com/GianiMichael/astra-platform" target="_blank" rel="noopener">Case study &rarr;</a>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="card" id="prospecting">
+        <span class="card__hairline" aria-hidden="true"></span>
+        <div class="card__row">
+          <div class="card__media">
+            <div class="browser-frame">
+              <div class="browser-frame__bar">
+                <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+              </div>
+              <div class="browser-frame__viewport">
+                <img src="../assets/homepage.png" alt="Waterfall Prospecting Engine preview">
+              </div>
+            </div>
+          </div>
+          <div class="card__body">
+            <h3>Waterfall Prospecting Engine</h3>
+            <dl class="card__pillars">
+              <div class="card__pillar">
+                <dt>Problem</dt>
+                <dd>Finding the right decision maker at target accounts meant manual searching across business listings and several contact databases.</dd>
+              </div>
+              <div class="card__pillar">
+                <dt>Approach</dt>
+                <dd>Built an app that finds accounts by vertical and location with Google Places, enriches contacts through a waterfall across Hunter.io, Prospeo, and Snov.io with cached results, matches titles by vertical, and routes contacts into Instantly campaigns.</dd>
+              </div>
+              <div class="card__pillar">
+                <dt>Result</dt>
+                <dd>One click from search to an enriched decision maker in an outreach sequence, ranked with public market data.</dd>
+              </div>
+            </dl>
+            <ul class="card__tags">
+              <li>React</li><li>Supabase</li><li>API Integration</li>
+            </ul>
+            <div class="card__links">
+              <a href="https://wavelead-navigator.lovable.app/" target="_blank" rel="noopener">Live demo &rarr;</a>
+              <a href="https://github.com/GianiMichael/wavelead-navigator" target="_blank" rel="noopener">GitHub &rarr;</a>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="card" id="value-calculator">
+        <span class="card__hairline" aria-hidden="true"></span>
+        <div class="card__row">
+          <div class="card__media">
+            <div class="browser-frame">
+              <div class="browser-frame__bar">
+                <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+              </div>
+              <div class="browser-frame__viewport">
+                <img src="../assets/derm-preview.png" alt="Demand value calculator dashboard preview">
+              </div>
+            </div>
+          </div>
+          <div class="card__body">
+            <h3>Demand Value Calculator</h3>
+            <dl class="card__pillars">
+              <div class="card__pillar">
+                <dt>Problem</dt>
+                <dd>Customers evaluating a new program need a clear dollar answer to "what is this worth to us," not a technical explanation.</dd>
+              </div>
+              <div class="card__pillar">
+                <dt>Approach</dt>
+                <dd>Built a Python pricing engine with a 20 test unit suite and an interactive dashboard that models each value stream under different scenarios, plus a button that turns the current scenario into a client ready proposal.</dd>
+              </div>
+              <div class="card__pillar">
+                <dt>Result</dt>
+                <dd>A tool that goes from scenario exploration to a customer facing proposal in one click.</dd>
+              </div>
+            </dl>
+            <ul class="card__tags">
+              <li>Python</li><li>Unit Testing</li><li>Value Modeling</li>
+            </ul>
+            <div class="card__links">
+              <a href="https://gianimichael.github.io/DERM-ROI-Calculator/dashboard/internal_analysis.html" target="_blank" rel="noopener">Live demo &rarr;</a>
+              <a href="https://github.com/GianiMichael/DERM-ROI-Calculator" target="_blank" rel="noopener">GitHub &rarr;</a>
+            </div>
+          </div>
+        </div>
+      </article>
+    </div>
+    </div>
+  </section>
+
+  <section class="section" id="skills">
+    <div class="section-inner">
+      <p class="section__eyebrow">Skills</p>
+      <h2 class="section__title"><span class="headline-muted">What I</span> bring</h2>
+      <div class="spec-columns">
+        <div class="spec-col">
+          <div class="spec-group">
+            <p class="spec-label">Deployment</p>
+            <div class="spec-rule"></div>
+            <ul class="spec-list">
+              <li>Use Case Discovery</li>
+              <li>AI Solution Design</li>
+              <li>Workflow Mapping</li>
+              <li>Change Management</li>
+              <li>Customer Onboarding</li>
+            </ul>
+          </div>
+          <div class="spec-group">
+            <p class="spec-label">Commercial</p>
+            <div class="spec-rule"></div>
+            <ul class="spec-list">
+              <li>Deal Structuring</li>
+              <li>Executive Presentations</li>
+              <li>Enterprise Account Strategy</li>
+              <li>Stakeholder Mapping</li>
+            </ul>
+          </div>
+        </div>
+        <div class="spec-col">
+          <div class="spec-group">
+            <p class="spec-label">Build</p>
+            <div class="spec-rule"></div>
+            <ul class="spec-list">
+              <li>Python</li>
+              <li>FastAPI</li>
+              <li>REST APIs and Webhooks</li>
+              <li>React</li>
+              <li>Supabase</li>
+            </ul>
+          </div>
+          <div class="spec-group">
+            <p class="spec-label">AI Tools</p>
+            <div class="spec-rule"></div>
+            <ul class="spec-list">
+              <li>ElevenLabs ElevenAgents</li>
+              <li>Claude and Claude Code</li>
+              <li>ChatGPT</li>
+              <li>Lovable</li>
+            </ul>
+          </div>
+          <div class="spec-group">
+            <p class="spec-label">Languages</p>
+            <div class="spec-rule"></div>
+            <ul class="spec-list">
+              <li>English (native)</li>
+              <li>Portuguese (conversational)</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--contact" id="contact">
+    <div class="section-inner">
+      <p class="section__eyebrow">Contact</p>
+      <h2 class="section__title">Let's talk</h2>
+      <p class="contact__sub">Happy to walk through any of these builds live.</p>
+
+      <div class="contact__grid">
+        <a class="contact__item" href="mailto:Giancarlo.Michael@outlook.com">
+          <span class="contact__label">Email</span>
+          <span class="contact__value">Giancarlo.Michael@outlook.com</span>
+        </a>
+        <a class="contact__item" href="tel:+16616095805">
+          <span class="contact__label">Phone</span>
+          <span class="contact__value">(661) 609-5805</span>
+        </a>
+        <a class="contact__item" href="https://linkedin.com/in/giancarlo-michael" target="_blank" rel="noopener">
+          <span class="contact__label">LinkedIn</span>
+          <span class="contact__value">linkedin.com/in/giancarlo-michael</span>
+        </a>
+        <a class="contact__item" href="https://github.com/GianiMichael" target="_blank" rel="noopener">
+          <span class="contact__label">GitHub</span>
+          <span class="contact__value">github.com/GianiMichael</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <p>&copy; <span id="year"></span> Giancarlo Michael &middot; San Diego, CA</p>
+</footer>
+
+<script src="../js/main.js"></script>
+</body>
+</html>
