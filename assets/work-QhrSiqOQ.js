@@ -1,0 +1,1 @@
+import{t as e}from"./jsx-runtime-Cltr0gcK.js";import{u as t}from"./index-dWeExcEc.js";var n=e();function r(){return(0,n.jsx)(t,{})}export{r as component};
